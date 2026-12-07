@@ -1,6 +1,18 @@
 /* Publications data source-of-truth (edit this file). */
 window.PUBLICATIONS = [
   {
+    "title": "The Persona of Dorian Gray: Auditing Safety Failures in Role-Play AI Companions",
+    "authors": "Zehang Deng, Wanlun Ma, Ruoxi Sun, Minhui Xue, Sheng Wen, Yang Xiang",
+    "venue": "USENIX Security Symposium",
+    "year": 2027
+  },
+  {
+    "title": "SoK: Data Unlearnability Meets Machine Unlearning for Model Dememorization",
+    "authors": "Mengying Zhang, Derui Wang, Ruoxi Sun, Xiaoyu Xia, Jianfeng Chi, Shuang Hao, Minhui Xue",
+    "venue": "USENIX Security Symposium",
+    "year": 2027
+  },
+  {
     "title": "Catch-Only-One: Non-Transferable Examples for Model-Specific Authorization",
     "authors": "Zihan Wang, Ethan Ma, Zhongkui Ma, Shuofeng Liu, Akide Liu, Derui Wang, Minhui Xue, Guangdong Bai",
     "venue": "Conference on Neural Information Processing Systems (NeurIPS)",
